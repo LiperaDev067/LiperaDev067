@@ -20,16 +20,16 @@
 
 ### Co-Founder @ Hadros
 
-Hadros Solutions é um estúdio de tecnologia no Paraguai, uma *software factory* que transforma ideias em sistemas.
+Hadros Solutions is a technology studio in Paraguay, a *software factory* that turns ideas into systems.
 
-| Serviço | Descrição |
+| Service | Description |
 |:--|:--|
-| Software sob medida | Desenvolvimento de sistemas feitos para cada cliente |
-| Gestão para PyMEs | Sistemas de gestão para pequenas e médias empresas |
-| Restaurantes | Sistema específico para o setor de restaurantes |
-| Business Intelligence | Dados, análise e indicadores para decisão |
+| Custom Software | Systems built for each client's needs |
+| SME Management Systems | Management software for small and medium-sized businesses |
+| Restaurants | System built specifically for restaurant operations |
+| Business Intelligence | Data, analysis, and indicators for decision-making |
 
-[![Site](https://img.shields.io/badge/Site-hadros.solutions-1A1A1A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hadros.solutions)
+[![Website](https://img.shields.io/badge/Website-hadros.solutions-1A1A1A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hadros.solutions)
 [![Instagram](https://img.shields.io/badge/Instagram-hadrossolutions-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/hadrossolutions)
 
 ---
