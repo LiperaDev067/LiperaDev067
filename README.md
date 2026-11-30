@@ -4,7 +4,7 @@
 
 **Backend & Data Director**
 
-**Co-Founder @ [Hadros](https://hadros.solutions) · Business Intelligence PO @ Inpasa**
+**Co-Founder @ [Hadros](https://hadros.solutions) · Business Intelligence PO @ [Inpasa](https://www.inpasa.com.py/)**
 
 <br>
 
