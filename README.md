@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
 
 # Hi, I'm Lipera
@@ -31,11 +30,3 @@
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hiago.hsar@hotmail.com)
 ![Discord](https://img.shields.io/badge/Discord-liperadev-5865F2?style=for-the-badge&logo=discord&logoColor=white)
-
-<!---
-LiperaDev067/LiperaDev067 is a special repository because its README.md (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
-```
-
-Tirei o ID numérico do Discord: ele identifica a conta de forma única, e o README fica público no seu perfil.
