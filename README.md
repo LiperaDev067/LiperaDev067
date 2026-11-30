@@ -2,7 +2,7 @@
 
 # Hi, I'm Lipera
 
-**DBA · Data Curator · Co-Founder @ Hadros**
+**DBA · Data Curator · Co-Founder @ [Hadros](https://hadros.solutions)**
 
 **Business Intelligence PO @ Inpasa**
 
@@ -13,6 +13,22 @@
 ![BI](https://img.shields.io/badge/Business-Intelligence-F2C811?style=for-the-badge&logoColor=black)
 
 </div>
+
+---
+
+### Co-Founder @ Hadros
+
+Hadros Solutions é um estúdio de tecnologia no Paraguai, uma *software factory* que transforma ideias em sistemas.
+
+| Serviço | Descrição |
+|:--|:--|
+| Software sob medida | Desenvolvimento de sistemas feitos para cada cliente |
+| Gestão para PyMEs | Sistemas de gestão para pequenas e médias empresas |
+| Restaurantes | Sistema específico para o setor de restaurantes |
+| Business Intelligence | Dados, análise e indicadores para decisão |
+
+[![Site](https://img.shields.io/badge/Site-hadros.solutions-1A1A1A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hadros.solutions)
+[![Instagram](https://img.shields.io/badge/Instagram-hadrossolutions-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/hadrossolutions)
 
 ---
 
