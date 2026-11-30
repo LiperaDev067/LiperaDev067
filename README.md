@@ -1,16 +1,18 @@
 <div align="center">
 
-# Hi, I'm Lipera
+# Hi, I'm Hiago Siqueira
 
-**DBA · Data Curator · Co-Founder @ [Hadros](https://hadros.solutions)**
+**Backend & Data Director**
 
-**Business Intelligence PO @ Inpasa**
+**Co-Founder @ [Hadros](https://hadros.solutions) · Business Intelligence PO @ Inpasa**
 
 <br>
 
-![DBA](https://img.shields.io/badge/Role-DBA-336791?style=for-the-badge)
-![Data Curator](https://img.shields.io/badge/Data-Curator-8A2BE2?style=for-the-badge)
+![DBA](https://img.shields.io/badge/DBA-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![API REST](https://img.shields.io/badge/API-REST%20/%20RESTful-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Backend](https://img.shields.io/badge/Backend-Engineering-2D3748?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![BI](https://img.shields.io/badge/Business-Intelligence-F2C811?style=for-the-badge&logoColor=black)
+![Data](https://img.shields.io/badge/Data-Analytics-8A2BE2?style=for-the-badge)
 
 </div>
 
